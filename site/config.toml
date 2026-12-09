@@ -35,4 +35,4 @@ url = "https://github.com/rust-bitcoin/rust-bitcoin"
 [[params.social]]
 key = 2
 name = "miniscript"
-url = "https://github.com/rust-bitcoin/rust-miniscript"
+url = "https://git.rust-bitcoin.org/rust-bitcoin/rust-miniscript"
