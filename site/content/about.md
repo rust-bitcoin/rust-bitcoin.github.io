@@ -18,7 +18,7 @@ you may find useful when writing Rust code that interacts with the Bitcoin netwo
 - [corepc](https://github.com/rust-bitcoin/corepc): A set of crates for interacting with the Bitcoin
   Core JSON-RPC API.
 
-- [rust-miniscript](https://github.com/rust-bitcoin/rust-miniscript): Miniscript is an alternative
+- [rust-miniscript](https://git.rust-bitcoin.org/rust-bitcoin/rust-miniscript): Miniscript is an alternative
   to Bitcoin Script. It can be efficiently and simply encoded as Script to ensure that it works on
   the Bitcoin blockchain, but its design is very different.
 
